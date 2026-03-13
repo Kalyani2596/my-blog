@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SSVPS College</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+        }
+
+        /* Header */
+        header {
+            background: #1e3c72;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Navigation */
+        nav {
+            background: #16325c;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+        }
+
+        nav a:hover {
+            background: #ff9800;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        /* About Section */
+        .about {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* Courses Section */
+        .courses {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 40px 20px;
+        }
+
+        .course-card {
+            background: white;
+            width: 30%;
+            min-width: 250px;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        .course-card:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: #e8eef5;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        input, textarea {
+            width: 60%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #1e3c72;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ff9800;
+        }
+
+        /* Footer */
+        footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .courses {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            input, textarea {
+                width: 90%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>SSVPS College</h1>
+    <p>Shri Shivaji Vidya Prasarak Sanstha</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Courses</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to SSVPS College</h2>
+    <p>Empowering Students for a Bright Future</p>
+</section>
+
+<section class="about">
+    <h2>About Us</h2>
+    <p>SSVPS College provides quality education in Science, Commerce and Computer Science with modern infrastructure and experienced faculty.</p>
+</section>
+
+<section class="courses">
+    <div class="course-card">
+        <h3>B.Sc Computer Science</h3>
+        <p>Learn programming, AI, Data Science and Software Development.</p>
+    </div>
+
+    <div class="course-card">
+        <h3>B.Com</h3>
+        <p>Build strong foundation in Finance, Accounting and Business.</p>
+    </div>
+
+    <div class="course-card">
+        <h3>B.A</h3>
+        <p>Explore Arts, Humanities and Social Sciences.</p>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact Us</h2>
+    <input type="text" placeholder="Enter Your Name"><br>
+    <input type="email" placeholder="Enter Your Email"><br>
+    <textarea rows="4" placeholder="Enter Your Message"></textarea><br>
+    <button>Submit</button>
+</section>
+
+<footer>
+    <p>© 2026 SSVPS College | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
